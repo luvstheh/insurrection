@@ -1,0 +1,31 @@
+# Insurrection
+
+Un skill pour agents IA qui améliore un projet existant en un seul lancement : jeu, présentation, code ou document.
+
+1. L'agent note le projet sur 5 axes, avec des mesures.
+2. Il sauvegarde, puis répartit le travail entre des experts : physique, graphismes, 3D, textures, illustrations.
+3. Un dernier expert vérifie le résultat. Si la cible n'est pas atteinte, un nouveau passage repart.
+
+## Installer
+
+Copier `skills/insurrection` dans le dossier de skills de l'agent. Pour Claude Code : `~/.claude/skills/`.
+
+Puis demander : « Booste ce projet à fond. »
+
+L'agent modifie beaucoup de fichiers : à lancer sur un projet sauvegardé.
+
+## Crédits
+
+Les guides des experts viennent de projets open source, renommés `GUIDE.md` :
+
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills), MIT
+- [majidmanzarpour/blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills), MIT
+- [HermeticOrmus/claude-code-game-development](https://github.com/HermeticOrmus/claude-code-game-development), MIT
+- [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills), Apache 2.0
+- [Randroids-Dojo/Godot-Claude-Skills](https://github.com/Randroids-Dojo/Godot-Claude-Skills), MIT
+
+Chaque expert garde ses licences d'origine dans `LICENSES/` et la liste de ses sources dans `SOURCES.md`.
+
+## Licence
+
+[MIT](LICENSE) pour le reste.
