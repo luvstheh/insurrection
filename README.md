@@ -1,3 +1,9 @@
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="img/insurrection.jpg">
+<source type="image/avif" srcset="img/insurrection.avif">
+<img src="img/insurrection.webp" width="100%" alt="Des pavés se soulèvent, forment cinq colonnes (impact visuel, ressenti, contenu, finition, technique), puis un A cerclé">
+</picture>
+
 # Insurrection
 
 Un skill pour agents IA qui améliore un projet existant en un seul lancement : jeu, présentation, code ou document.
