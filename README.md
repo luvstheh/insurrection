@@ -16,9 +16,11 @@ Un skill pour agents IA qui améliore un projet existant en un seul lancement : 
 
 Copier `skills/insurrection` dans le dossier de skills de l'agent. Pour Claude Code : `~/.claude/skills/`.
 
-Puis demander : « Booste ce projet à fond. »
+Puis demander : « Revoyons les effets lumières. »
 
-L'agent modifie beaucoup de fichiers : à lancer sur un projet sauvegardé.
+L'agent modifie beaucoup de fichiers : à lancer sur un projet sauvegardé ou connexion ssh.
+
+En fonction des méthodes agentiques de chacun, vous pouvez y ajouter des skills comme "ponytail" et a contrario "superpoweslab".
 
 ## Crédits
 
